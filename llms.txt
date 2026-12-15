@@ -1,0 +1,40 @@
+# Anthropic 教你造 AI Agent（Building Effective Agents 图解版）
+
+> Anthropic 官方文章《Building Effective Agents》的零基础中文图解教程。14 节课，45 张术语白话卡，53 道自测题，单文件 HTML，双端适配，离线可用。
+
+- **在线阅读**: https://laowang-ai-xbb.github.io/effective-agents-illustrated/
+- **原作**: https://www.anthropic.com/research/building-effective-agents
+- **作者**: 老王AI瞎bb (https://github.com/laowang-ai-xbb)
+- **协议**: MIT（原作署名归 Anthropic）
+- **语言**: 简体中文
+- **难度**: 零基础，不要求编程经验
+
+## 课程结构
+
+### 第 1 章 · 判断：要不要用 Agent
+- c0 工作流 vs Agent：一条分界线
+- c1 能不用就不用：最简单方案优先
+- c2 框架的甜头与代价：什么时候自己写
+
+### 第 2 章 · 积木：增强型 LLM
+- c3 增强型 LLM：检索 + 工具 + 记忆三件套
+
+### 第 3 章 · 五种套路（工作流）
+- c4 提示词链 Prompt Chaining：把大任务拆成固定几步
+- c5 路由 Routing：先分类，再分发给专门的分支
+- c6 并行 Parallelization：分头干活（sectioning）与投票（voting）
+- c7 调度者-执行者 Orchestrator-Workers：一个大脑分配任务
+- c8 评估循环 Evaluator-Optimizer：一个干活的，一个挑刺的
+
+### 第 4 章 · Agent 本体
+- c9 自主 Agent：模型在循环里自己当家
+- c10 ACI：给 AI 用的界面，和人机界面一样重要
+
+### 第 5 章 · 实战与原则
+- c11 真实案例：客服 Agent 与编码 Agent
+- c12 组合与定制：套路可以混搭
+- c13 三条原则：简单 / 透明 / 精心设计 ACI
+
+## 关键词
+
+ai-agent, agentic-ai, anthropic, building-effective-agents, prompt-chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer, ACI, llm, claude, 中文教程, 图解, 零基础
