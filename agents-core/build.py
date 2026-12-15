@@ -87,9 +87,11 @@ s = s.replace('<b>20</b><span>节课程</span>', '<b>14</b><span>节课程</span
 s = s.replace('<b>20</b><span>张原创图解</span>', '<b>14</b><span>张原创图解</span>')
 s = s.replace('<b>60</b><span>张术语卡</span>', '<b>45</b><span>张术语卡</span>')
 s = re.sub(r'<p class="lead">.*?</p>',
-           '<p class="lead">把 Anthropic 的《Building Effective Agents》拆成一条零基础学习路线：'
+           '<p class="lead">把 Anthropic 内部构建有效AI智能体的实战经验拆成一条零基础学习路线：'
            '一块积木、五种工作流套路、一个自主 Agent。从「能不能不用」讲到「工具怎么设计」，不需要编程基础。</p>',
            s, count=1, flags=re.S)
+s = s.replace('目标 · 从 0 到看懂大企业怎么落地 AI Agent',
+              '目标 · 从 0 到看懂AI大厂怎么落地 AI Agent')
 s = re.sub(r'(<h1[^>]*>).*?(</h1>)', r'\1Anthropic 教你造 AI Agent\2', s, count=1, flags=re.S)
 
 # ---------- 5. 课程正文 ----------
