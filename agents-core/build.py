@@ -100,6 +100,15 @@ b = s.index('<section class="lesson" id="exams">')
 body = '\n<!-- ==================== 正文：Building Effective Agents ==================== -->\n'
 body += '\n\n'.join(LESSONS) + '\n\n'
 s = s[:a] + body + s[b:]
+# 课内自测的权威答案随 DOM 输出，运行时不再依赖共享骨架的固定数组。
+if len(LESSONS) != len(ANSWERS):
+    raise RuntimeError('LESSONS 与 ANSWERS 数量不一致')
+for _qi, _answer in enumerate(ANSWERS):
+    _old = '<div class="quiz" data-quiz="%d">' % _qi
+    _new = '<div class="quiz" data-quiz="%d" data-correct="%d">' % (_qi, _answer)
+    if s.count(_old) != 1:
+        raise RuntimeError('课内自测序号异常: %d' % _qi)
+    s = s.replace(_old, _new, 1)
 
 # ---------- 6. 术语表 ----------
 GLOSS = [
